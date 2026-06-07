@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday ❤️</title>
+
+<style>
+body{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family:Arial,sans-serif;
+    text-align:center;
+    padding:30px;
+}
+
+h1{
+    color:white;
+    font-size:50px;
+}
+
+.message{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    max-width:700px;
+    margin:auto;
+    font-size:22px;
+}
+
+img{
+    width:250px;
+    height:300px;
+    object-fit:cover;
+    border-radius:20px;
+    margin:10px;
+}
+
+button{
+    padding:15px 30px;
+    font-size:20px;
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#secret{
+    margin-top:20px;
+    font-size:28px;
+    color:white;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🎂 Happy Birthday [TRIVENI] 🎂</h1>
+
+<div class="message">
+Dear [TRIVENI],<br><br>
+
+Thank you for being such an amazing friend.
+You make every day brighter and every memory special.
+
+May this year bring you happiness,
+success and endless smiles.
+
+❤️ Happy Birthday ❤️
+</div>
+
+<br>
+
+<img src="photos/photo1.png"> 
+<img src="photos/photo2.png"> 
+<img src="photos/photo3.png"> 
+<img src="photos/photo4.png"> 
+
+<br><br>
+
+<button onclick="showMessage()">Open Surprise 🎁</button>
+
+<div id="secret"></div>
+
+<script>
+function showMessage(){
+document.getElementById("secret").innerHTML =
+"❤️ You are one of the most special people in my life ❤️";
+}
+</script>
+
+</body>
+</html>
